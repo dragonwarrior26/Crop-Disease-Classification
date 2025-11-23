@@ -1,0 +1,8 @@
+dataset/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+Result/*.png
+Result/*.csv
+!Result/experiment_results.csv
